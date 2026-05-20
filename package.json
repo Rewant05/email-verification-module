@@ -1,0 +1,27 @@
+{
+  "name": "email-verification-module",
+  "version": "1.0.0",
+  "description": "Node.js email verification module using syntax checks, DNS MX lookup, SMTP RCPT TO verification, did-you-mean typo detection, and Jest tests.",
+  "main": "src/emailVerifier.js",
+  "scripts": {
+  "start": "node server.js",
+  "test": "jest --coverage"
+},
+  "keywords": [
+    "email",
+    "verification",
+    "smtp",
+    "dns",
+    "mx",
+    "jest"
+  ],
+  "author": "Rewant Anand",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
